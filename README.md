@@ -4,7 +4,6 @@
 
 <p>This project helps blind people navigate their surroundings using AI. It features real-time object detection, voice feedback, live navigation, and distance monitoring to assist users in identifying objects and obstacles through spoken notifications.</p>
 
-
 </div>
 
 ---
@@ -56,7 +55,6 @@ winget install espeak-ng</code></pre>
 <h3 style="color:#1f4e79;">5️⃣ Optional: Set Environment Variable</h3>
 
 <p>To set up eSpeak NG on Windows, press <strong>Win + R</strong>, type <code>sysdm.cpl</code> and hit Enter to open System Properties. Go to the <strong>Advanced</strong> tab and click on <strong>Environment Variables</strong>. Under <strong>System variables</strong>, click <strong>New</strong> and add <code>C:\Program Files\eSpeak NG\</code> as the value. Click OK to save and apply the changes. This ensures Python can find eSpeak NG when running the detection script.</p>
-
 
 </div>
 
